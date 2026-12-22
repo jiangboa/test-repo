@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hello from TRAE</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    padding: 24px;
+    font-family: -apple-system, "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+    background: #0d1117;
+    color: #e6edf3;
+  }
+
+  .card {
+    width: min(560px, 100%);
+    padding: 48px 40px;
+    border-radius: 20px;
+    background: linear-gradient(160deg, #161b22 0%, #1c2432 100%);
+    border: 1px solid #2d3748;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, .45);
+  }
+
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 14px;
+    border-radius: 999px;
+    font-size: 13px;
+    color: #7ee787;
+    background: rgba(126, 231, 135, .1);
+    border: 1px solid rgba(126, 231, 135, .3);
+  }
+
+  .dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: #7ee787;
+    animation: pulse 2s ease-in-out infinite;
+  }
+
+  @keyframes pulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: .25; }
+  }
+
+  h1 {
+    margin: 24px 0 16px;
+    font-size: 34px;
+    line-height: 1.25;
+    letter-spacing: -.5px;
+    background: linear-gradient(90deg, #58a6ff, #a371f7 55%, #f778ba);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  p {
+    font-size: 15px;
+    line-height: 1.75;
+    color: #8b949e;
+  }
+
+  .steps {
+    margin-top: 32px;
+    padding-top: 28px;
+    border-top: 1px solid #21262d;
+    display: grid;
+    gap: 14px;
+  }
+
+  .step {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 14px;
+    color: #c9d1d9;
+  }
+
+  .num {
+    flex: 0 0 22px;
+    height: 22px;
+    display: grid;
+    place-items: center;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #58a6ff;
+    background: rgba(88, 166, 255, .12);
+  }
+
+  footer {
+    margin-top: 32px;
+    font-size: 12px;
+    color: #484f58;
+  }
+</style>
+</head>
+<body>
+  <main class="card">
+    <span class="badge"><span class="dot"></span>分支已部署到 main 之外的 demo-page</span>
+
+    <h1>Hello from TRAE</h1>
+
+    <p>
+      这个页面是我在 TRAE 云端环境里写好、提交到独立分支、再通过 Pull Request 提交的。
+      你在 GitHub 上看到的 diff，就是完整的一次代码改动记录。
+    </p>
+
+    <div class="steps">
+      <div class="step"><span class="num">1</span>在 demo-page 分支上创建文件</div>
+      <div class="step"><span class="num">2</span>提交并推送到 GitHub</div>
+      <div class="step"><span class="num">3</span>开 PR，逐行审阅改动</div>
+      <div class="step"><span class="num">4</span>合并后自动回到 main</div>
+    </div>
+
+    <footer>单文件页面 · 无外部依赖 · 可直接双击打开</footer>
+  </main>
+</body>
+</html>
